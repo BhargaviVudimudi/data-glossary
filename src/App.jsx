@@ -350,6 +350,10 @@ export default function App() {
           </div>
         </div>
 
+        <p style={{ color: "#9B9FB0", fontSize: 14, lineHeight: 1.6, margin: "16px 0 0", maxWidth: 640 }}>
+          A quick-reference flashcard glossary for the terminology that comes up constantly across data roles — engineers, analysts, scientists, and BI developers alike. Filter by difficulty level or category, flip a card to see a plain-language definition and a ready-to-say example sentence, and track which ones you've learned.
+        </p>
+
         <div style={{ position: "relative", margin: "20px 0 14px" }}>
           <Search size={15} color="#63667A" style={{ position: "absolute", left: 12, top: 11 }} />
           <input
@@ -382,8 +386,13 @@ export default function App() {
           </div>
         )}
 
-        <div style={{ display: "flex", alignItems: "center", gap: 6, marginTop: 30, color: "#4A4D5C", fontSize: 11, fontFamily: "'IBM Plex Mono', monospace" }}>
-          <Share2 size={12} /> favorites and known-terms are saved in this browser and stay next time you open this page
+        <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", flexWrap: "wrap", gap: 10, marginTop: 30 }}>
+          <div style={{ display: "flex", alignItems: "center", gap: 6, color: "#4A4D5C", fontSize: 11, fontFamily: "'IBM Plex Mono', monospace" }}>
+            <Share2 size={12} /> favorites and known-terms are saved in this browser and stay next time you open this page
+          </div>
+          <a href="https://github.com/BhargaviVudimudi/data-glossary" target="_blank" rel="noopener noreferrer" style={{ color: "#5C5F70", fontSize: 11, fontFamily: "'IBM Plex Mono', monospace", textDecoration: "none" }}>
+            built by Bhargavi Vudimudi
+          </a>
         </div>
       </div>
     </div>
